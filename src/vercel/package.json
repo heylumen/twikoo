@@ -12,21 +12,21 @@
   "homepage": "https://twikoo.js.org",
   "dependencies": {
     "akismet-api": "^5.1.0",
-    "axios": "^0.21.1",
+    "axios": "^1.20.0",
     "blueimp-md5": "^2.18.0",
     "bowser": "^2.11.0",
     "cheerio": "1.0.0-rc.5",
     "crypto-js": "^4.0.0",
-    "dompurify": "^2.2.6",
+    "dompurify": "^3.4.15",
     "dy-node-ip2region": "^1.0.1",
     "form-data": "^4.0.0",
     "jsdom": "^16.4.0",
     "marked": "^4.0.12",
     "mongodb": "^3.6.3",
-    "nodemailer": "^6.4.17",
+    "nodemailer": "^10.0.2",
     "pushoo": "latest",
     "tencentcloud-sdk-nodejs": "^4.0.65",
-    "uuid": "^8.3.2",
-    "xml2js": "^0.4.23"
+    "uuid": "^14.0.2",
+    "xml2js": "^0.6.2"
   }
 }
